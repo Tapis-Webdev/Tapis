@@ -1,16 +1,32 @@
 {
   "files": {
-    "main.css": "/static/css/main.f855e6bc.css",
-    "main.js": "/static/js/main.c47cc397.js",
+    "main.css": "/static/css/main.d60eb861.css",
+    "main.js": "/static/js/main.8a824e60.js",
     "static/js/488.fc6e7085.chunk.js": "/static/js/488.fc6e7085.chunk.js",
-    "static/media/logo.svg": "/static/media/logo.6ce24c58023cc2f8fd88fe9d219db6c6.svg",
+    "static/media/fa-solid-900.ttf": "/static/media/fa-solid-900.2582b0e4bcf85eceead0.ttf",
+    "static/media/fa-brands-400.ttf": "/static/media/fa-brands-400.1815e00441357e01619e.ttf",
+    "static/media/fa-solid-900.woff2": "/static/media/fa-solid-900.2463b90d9a316e4e5294.woff2",
+    "static/media/sloop-script-regular.ttf": "/static/media/sloop-script-regular.a0ad6e9c4d7b593cdcbe.ttf",
+    "static/media/fa-brands-400.woff2": "/static/media/fa-brands-400.c210719e60948b211a12.woff2",
+    "static/media/fa-regular-400.ttf": "/static/media/fa-regular-400.914997e1bdfc990d0897.ttf",
+    "static/media/DMSans-Regular.ttf": "/static/media/DMSans-Regular.36401d66ca415d09e170.ttf",
+    "static/media/Futura Heavy Italic font.ttf": "/static/media/Futura Heavy Italic font.815a0751cf3a349980ef.ttf",
+    "static/media/Futura Heavy font.ttf": "/static/media/Futura Heavy font.af72c25a6945b0f48abb.ttf",
+    "static/media/futura medium bt.ttf": "/static/media/futura medium bt.4e762c29ef7b44ca51cb.ttf",
+    "static/media/DMSerifDisplay-Regular.woff": "/static/media/DMSerifDisplay-Regular.6e91047555e8c9fa1eb7.woff",
+    "static/media/fa-regular-400.woff2": "/static/media/fa-regular-400.89999bdf5d835c012025.woff2",
+    "static/media/Rheiborn_Sans_Clean.ttf": "/static/media/Rheiborn_Sans_Clean.66d84ce6201307228ce9.ttf",
+    "static/media/BicolExpressFontRegular-JR7gn.ttf": "/static/media/BicolExpressFontRegular-JR7gn.5b9a66a818b307a2549e.ttf",
+    "static/media/Rheiborn_Sans_Clean.otf": "/static/media/Rheiborn_Sans_Clean.3418344354152b1d55ac.otf",
+    "static/media/fa-v4compatibility.ttf": "/static/media/fa-v4compatibility.da94ef451f4969af06e6.ttf",
+    "static/media/fa-v4compatibility.woff2": "/static/media/fa-v4compatibility.ea8f94e1d22e0d35ccd4.woff2",
     "index.html": "/index.html",
-    "main.f855e6bc.css.map": "/static/css/main.f855e6bc.css.map",
-    "main.c47cc397.js.map": "/static/js/main.c47cc397.js.map",
+    "main.d60eb861.css.map": "/static/css/main.d60eb861.css.map",
+    "main.8a824e60.js.map": "/static/js/main.8a824e60.js.map",
     "488.fc6e7085.chunk.js.map": "/static/js/488.fc6e7085.chunk.js.map"
   },
   "entrypoints": [
-    "static/css/main.f855e6bc.css",
-    "static/js/main.c47cc397.js"
+    "static/css/main.d60eb861.css",
+    "static/js/main.8a824e60.js"
   ]
 }
