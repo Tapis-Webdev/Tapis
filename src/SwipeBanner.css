@@ -1,0 +1,25 @@
+
+
+  .banner-gallery {
+    margin-top: 0px;
+    display: flex;
+    flex-direction: column; /* Stack thumbnails under the main image */
+    align-items: center;
+    gap: 10px; /* Spacing between main image and thumbnails */
+}
+
+.banner-image img {
+    height: 1200px;
+    width: 100%; /* Full width for mobile devices */
+    object-fit: cover; /* Ensures the image fits within the container without stretching */
+}
+
+/* For mobile devices */
+@media (max-width: 768px) {
+    .banner-image img {
+        height: 600px; /* Set image height to fill the viewport height */
+        width: 100%; /* Adjust width to maintain aspect ratio */
+        object-fit: cover; /* Crop and adjust the image to fill the space */
+    }
+  
+}

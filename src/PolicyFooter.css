@@ -1,0 +1,88 @@
+/* PolicyFooter.css */
+.policyfooter {
+    padding: 10px 0;
+    text-align: center;
+  }
+  
+  .list {
+    display: flex;
+    list-style: none;
+    padding: 0;
+    white-space: nowrap;
+    gap: 10px;
+  }
+  
+  .link {
+    background-color: transparent;
+    color: #2b3422;
+    border: none;
+    cursor: pointer;
+    font-size: 14px;
+    text-decoration: underline;
+    padding: 5px 10px;
+  }
+  
+  .policy-modal {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: rgba(0, 0, 0, 0.5);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    z-index: 1000;
+  }
+  
+  .policy-modal-content {
+    font-family: 'Dm Sans';
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 5px;
+    max-width: 60%;
+    width: 100%;
+    text-align: left;
+    max-height: 80%;
+  }
+  .policy-modal-content h3{
+    font-family: 'Dm Serif';
+    display: flex;
+    justify-self: center;
+  }
+  .policy-modal-content p{
+    font-family: 'Dm Sans';
+  }
+  
+  .modal-content1 {
+    height:  50vh;
+    overflow-y: scroll; /* Enables vertical scrolling */
+    padding: 10px;
+    background-color: white; /* Consistent background color */
+  }
+  
+  .policy-close-button {
+    text-align: center;
+    display: flex;
+    justify-self: center;
+    background-color: #333;
+    color: #fff;
+    border: none;
+    padding: 5px 10px;
+    cursor: pointer;
+    border-radius: 3px;
+    margin-top: 10px;
+  }
+  @media (max-width: 899px) {
+    .list {
+        display: flex;
+        list-style: none;
+        padding: 0;
+        white-space: wrap;
+      }   
+      .link {
+        padding: 1px;
+      }
+      
+}

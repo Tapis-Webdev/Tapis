@@ -1,0 +1,74 @@
+.howwework-container {
+    display: flex; /* Ensures flexbox alignment */
+    flex-direction: column;
+    align-items: center; /* Centers content horizontally */
+    text-align: center;
+    width: 100%;
+    margin-bottom: 100px
+  }
+  
+  .howwework-text
+  {
+    text-align: justify;
+    width: 70%;
+    margin-bottom: 20px;
+    margin-top: 20px;
+  }
+  .howwework-text h2{
+    font-family: "Dm Serif";
+    display: flex; /* Ensures flexbox alignment */
+    flex-direction: column;
+    align-items: center; /* Centers content horizontally */
+    font-size: large;
+    justify-self: center;
+    font-size: 17px;
+  }
+  .howwework-text p{
+    font-weight: lighter;
+    font-size: 16px;
+    font-style: normal;
+    font-family: "Dm Sans";
+  }
+  .howweworkimg
+  {
+    width: 70%;
+    height: 800px;
+    object-fit: cover;
+    margin-top: 50px;
+    display: none;
+  }
+  .howweworkimg1
+  {
+    width: 70%;
+    height: 800px;
+    object-fit: cover;
+    margin-bottom: 50px;
+  }
+ 
+ 
+  @media (max-width: 599px) {
+    .howwework-text
+  {
+    width: 90%;
+    text-align: justify;
+  }
+  .howwework-text p{
+    font-size: 14px;
+  }
+  .howweworkimg
+  {
+    width: 100%;
+    height: auto;
+    margin-top: 0px;
+    display: block;
+  }
+  .howweworkimg1
+  {
+    width: 100%;
+    height: auto;
+    display: none;
+  }
+  .howwework-container {
+    margin-bottom: 0px;
+  }
+    }

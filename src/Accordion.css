@@ -1,0 +1,58 @@
+
+
+  
+  .accordion-section {
+    border-bottom: 1px solid #ddd;
+  }
+  
+  .accordion-section:last-child {
+    border-bottom: none;
+  }
+  
+  .accordion-header {
+    background-color: transparent;
+    color: #3a505b;
+    padding: 15px;
+    width: 100%;
+    text-align: justify;
+    /* border: 1px solid #3a505b; */
+    border: none;
+    outline: none;
+    font-size: 16px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    cursor: pointer;
+    font-weight: lighter;
+    font-family: "Dm Serif";
+    border-radius: 10px;
+  }
+  
+  .accordion-icon {
+    font-size: 20px;
+  }
+  
+  .accordion-content {
+    padding: 15px;
+    background-color: #ebebeb49;
+    font-size: 15px;
+    line-height: 1.6;
+    color: #555;
+    font-family: 'Dm Sans';
+    border: none;
+    /* border-right: 1px solid #3a505b;
+    border-left: 1px solid #3a505b;
+    border-bottom: 1px solid #3a505b; */
+    border-radius: 10px;
+    text-align: left;
+    white-space: pre-line;
+
+  }
+  .mcare
+  {
+    font-family: 'Dm Sans';
+  }
+/*   
+  .accordion-header:hover {
+   
+  } */

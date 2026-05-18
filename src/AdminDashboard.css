@@ -1,0 +1,159 @@
+/* Styles for the Admin Dashboard */
+.admin-dashboard {
+    display: flex;
+    height: 100vh; /* Full viewport height */
+    background-color: #ffffff; /* Dark background */
+    font-family: Arial, sans-serif;
+    padding: 20px;
+}
+
+.card {
+    background-color: rgb(235, 235, 235); /* Darker background for the card */
+    color: rgb(255, 255, 255); /* White text */
+    padding: 20px;
+    border-radius: 12px; /* Rounded corners */
+    box-shadow: 0 4px 10px rgba(255, 255, 255, 0.15); /* Shadow for depth */
+    width: 40%; /* Fixed width for the card */
+    height: auto;
+    text-align: center; /* Center content within the card */
+    border: 1px solid #2b3422;
+}
+
+.dashboard-title {
+    color: rgb(0, 0, 0);
+    margin-bottom: 40px;
+    font-family: "Rheiborn Sans Clean";
+    font-weight: lighter;
+    font-size: 2.5rem; /* Smaller title font size for card */
+}
+
+.button-group1 {
+    margin-bottom: 30px;
+    display: flex;
+    flex-direction: column;
+    justify-content: left; /* Center the buttons */
+    gap: 10px; /* Space between buttons */
+
+}
+
+.dashboard-button {
+    color: #2b3422; /* White text */
+    background-color: transparent;
+    padding: 15px 30px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    font-size: medium;
+    font-family: "Futura Medium";
+    text-transform: uppercase;
+    border-radius: 8px;
+    width: 250px;
+    border:none;
+    text-align: left;
+}
+.dashboard-button.active
+{
+   background-color: #2b3422;
+   color: #ffffff;
+}
+
+.dashboard-button:hover {
+    border: 1px solid #2b3422;
+}
+
+.notification {
+    color: #ffffff; /* White text */
+    padding: 10px 20px;
+    background-color: #2c9b35; /* Green notification background */
+    border-radius: 8px;
+    position: fixed;
+    top: 40%;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 1000;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+    font-weight: bold;
+    transition: opacity 0.5s ease-in-out;
+    opacity: 0;
+    animation: fadeInOut 3s forwards;
+}
+.product-data-container
+{
+    height: 90%;
+    padding: 20px;
+}
+.product-data-table-container
+{
+
+    overflow-y: scroll;
+    height: 82%;
+}
+
+
+
+/* Fade-in and fade-out animation */
+@keyframes fadeInOut {
+    0% {
+        opacity: 0;
+    }
+    10% {
+        opacity: 0.7;
+    }
+    90% {
+        opacity: 0.7;
+    }
+    100% {
+        opacity: 0;
+    }
+}
+
+/* ===== Mobile Responsive Styles ===== */
+@media (max-width: 768px) {
+    .admin-dashboard {
+        flex-direction: column;
+        align-items: center;
+        height: auto;
+        padding: 10px;
+    }
+
+    .card {
+        width: 100%;
+        margin-bottom: 20px;
+        padding: 15px;
+    }
+
+    .dashboard-title {
+        font-size: 1.8rem;
+        margin-bottom: 20px;
+    }
+
+    .button-group1 {
+        width: 100%;
+        align-items: center;
+    }
+
+    .dashboard-button {
+        width: 90%;
+        font-size: 0.95rem;
+        padding: 12px 20px;
+    }
+
+    .product-data-container {
+        padding: 10px;
+    }
+
+    .product-data-table-container {
+        height: auto;
+        max-height: 400px;
+    }
+}
+
+@media (max-width: 480px) {
+    .dashboard-title {
+        font-size: 1.5rem;
+    }
+
+    .dashboard-button {
+        font-size: 0.85rem;
+        padding: 10px 15px;
+    }
+}

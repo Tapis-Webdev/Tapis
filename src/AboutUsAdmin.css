@@ -1,0 +1,62 @@
+.homepage-container {
+  font-family: "Dm Serif";
+  padding: 40px;
+}
+
+/* Each section card */
+.admin-section {
+  background-color: #fff;
+  border-radius: 8px;
+  padding: 50px;
+  margin-bottom: 30px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.274);
+}
+
+/* Section title */
+.admin-section h2 {
+  margin-bottom: 15px;
+  font-size: 1.2rem;
+  font-weight: 600;
+}
+
+/* Labels */
+.admin-label {
+  display: block;
+  font-size: 0.9rem;
+  font-weight: 500;
+  margin-bottom: 6px;
+  color: #333;
+}
+
+/* Text input and textarea styling */
+.admin-input,
+.admin-textarea {
+  width: 100%;
+  padding: 10px;
+  background-color: #2b3422;
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  margin-bottom: 15px;
+  font-size: 0.95rem;
+}
+
+.admin-input:focus,
+.admin-textarea:focus {
+  outline: 2px solid #000;
+}
+
+/* Save Changes button */
+.admin-button {
+  background-color: #2b3422;
+  color: #fff;
+  font-weight: 600;
+  padding: 10px 16px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.admin-button:hover {
+  background-color: #333;
+}

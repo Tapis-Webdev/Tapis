@@ -1,0 +1,39 @@
+.TermsOfServiceContainer {
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+  /* Removed justify-content/align-items as they only work with flex/grid */
+  width: 80%;
+  text-align: left;
+  margin-top: 50px;
+  margin-bottom: 50px;
+}
+
+.TermsOfServiceContainer p {
+  font-family: "Dm Sans", sans-serif;
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+.TermsOfServiceContainer h3 {
+  font-family: "Dm Serif", serif;
+}
+
+@media (max-width: 899px) {
+  .TermsOfServiceContainer {
+    width: 90%;
+    margin-top: 20px;
+    margin-bottom: 50px;
+  }
+
+  .TermsOfServiceContainer p {
+    font-size: 14px;
+    
+    /* Justification for mobile */
+    text-align: justify;
+    text-justify: inter-word;
+
+    
+    line-height: 1.5;
+  }
+}

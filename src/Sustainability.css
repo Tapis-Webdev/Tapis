@@ -1,0 +1,80 @@
+.sustainability-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  width: 100%;
+}
+
+.sustainability-text {
+  text-align: justify;
+  width: 70%;
+  margin-bottom: 20px;
+  margin-top: 20px;
+}
+
+.sustainability-text h2 {
+  font-family: "Dm Serif", serif;
+  text-align: center; /* Simplified from flex */
+  font-size: 17px;
+  margin-bottom: 15px;
+}
+
+.sustainability-text p {
+  font-weight: 300; /* 'lighter' */
+  font-size: 16px;
+  font-style: normal;
+  font-family: "Dm Sans", sans-serif;
+  line-height: 1.6;
+}
+
+.sustainabilityimg {
+  width: 50%;
+}
+
+.sustainabilityimgdesktop {
+  display: block;
+  width: 100%;
+  object-fit: cover;
+  height: auto;
+}
+
+.sustainabilityimgmobile {
+  display: none;
+}
+
+@media (max-width: 899px) {
+  .sustainabilityimgdesktop {
+    display: none;
+  }
+
+  .sustainabilityimgmobile {
+    width: 100%;
+    height: auto;
+    display: block;
+  }
+
+  .sustainability-text {
+    width: 92%; /* Slightly narrower than 96% looks better with justified text */
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .sustainability-text h2 {
+    text-align: center;
+    font-size: 18px; /* Slightly larger for mobile headers */
+  }
+
+  .sustainability-text p {
+    font-size: 14px;
+    line-height: 1.5;
+
+    /* Justification logic */
+    text-align: justify !important;
+    text-justify: inter-word;
+  }
+
+  .sustainabilityimg {
+    width: 100%;
+  }
+}

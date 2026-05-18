@@ -1,0 +1,51 @@
+.animal-aid-container {
+    display: flex; /* Ensures flexbox alignment */
+    flex-direction: column;
+    align-items: center; /* Centers content horizontally */
+    text-align: center;
+    width: 100%;
+  }
+  
+  .animal-aid-text
+  {
+    text-align: justify;
+    width: 70%;
+    margin-bottom: 20px;
+    margin-top: 0;
+  }
+  .animal-aid-text h2{
+    font-family: "Dm Serif";
+    display: flex; /* Ensures flexbox alignment */
+    flex-direction: column;
+    align-items: center; /* Centers content horizontally */
+    font-size: large;
+    justify-self: center;
+    font-size: 17px;
+  }
+  .animal-aid-text p{
+    font-weight: lighter;
+    font-size: 16px;
+    font-style: normal;
+    font-family: "Dm Sans";
+  }
+ 
+  @media (max-width: 599px) {
+    .animal-aid-text
+  {
+    width: 90%;
+    text-align: justify;
+  }
+  .animal-aid-text p{
+    font-size: 14px;
+  }
+  .animal-aid-container {
+    margin-top: 0;
+    margin-bottom: 0;
+  }
+   .animalaidimg
+  {
+    margin-top: 0;
+    margin-bottom: 0;
+    width: 100%;
+}
+    }

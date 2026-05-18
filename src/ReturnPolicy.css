@@ -1,0 +1,38 @@
+.ReturnPolicyContainer {
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+  width: 80%;
+  text-align: left;
+  margin-bottom: 100px;
+  margin-top: 50px;
+}
+
+.ReturnPolicyContainer p {
+  font-family: "Dm Sans", sans-serif;
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+.ReturnPolicyContainer h3 {
+  font-family: "Dm Serif", serif;
+}
+
+@media (max-width: 899px) {
+  .ReturnPolicyContainer {
+    width: 90%; /* Keeps some padding on the sides */
+    margin-top: 20px;
+    margin-bottom: 50px;
+  }
+
+  .ReturnPolicyContainer p {
+    font-size: 14px;
+    line-height: 1.5;
+
+    /* Force Justification */
+    text-align: justify !important;
+    text-justify: inter-word;
+    
+
+  }
+}
